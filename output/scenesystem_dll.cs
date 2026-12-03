@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-11-07 05:49:15.654782500 UTC
+// 2026-12-03 02:22:18.932327800 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: scenesystem.dll
