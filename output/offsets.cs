@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-03 02:22:18.932327800 UTC
+// 2026-12-08 00:58:54.655064700 UTC
 
 namespace CS2Dumper.Offsets {
     // Module: client.dll
@@ -21,7 +21,7 @@ namespace CS2Dumper.Offsets {
     }
     // Module: engine2.dll
     public static class Engine2Dll {
-        public const nint dwBuildNumber = 0x6B2D1C;
+        public const nint dwBuildNumber = 0x6B2D18;
         public const nint dwNetworkGameClient = 0x9AFB70;
         public const nint dwNetworkGameClient_clientTickCount = 0x398;
         public const nint dwNetworkGameClient_deltaTick = 0x24C;
